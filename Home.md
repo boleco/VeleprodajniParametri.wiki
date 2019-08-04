@@ -5,6 +5,3 @@ Olakšanje se postiže tako što se u aplikaciju unose samo brojevi tj. vrednost
 Osim toga i mesto merenja se ne mora ukucavati nego se izabere iz spiska ponuđenih mesta merenja (Izvod, Tavan, Kraj Telekomove linije).  
 **Zašto treba olakšati unos parametara konekcije u Click mobile aplikaciju?**  
 Zato što je pisanje teksta na mobilnom telefonu spor i zamarajući posao pri kojem nastaju i mnoge greške. Radnika na terenu treba što više osloboditi administrativnog posla (pisanja) a ostaviti mu što više vremena za primarni posao (majstorski rad).
-  
-
-[[Preuzmi|https://github.com/boleco/VeleprodajniParametri]]
